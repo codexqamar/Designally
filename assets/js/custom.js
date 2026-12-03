@@ -1,3 +1,22 @@
+// Route every legacy chat trigger through the active Tawk widget. The contact
+// page remains a usable fallback if the third-party widget has not loaded.
+document.addEventListener('click', function (event) {
+    var trigger = event.target.closest('.chat, a[href*="$zopim.livechat"]');
+
+    if (!trigger) {
+        return;
+    }
+
+    event.preventDefault();
+    event.stopImmediatePropagation();
+
+    if (window.Tawk_API && typeof window.Tawk_API.toggle === 'function') {
+        window.Tawk_API.toggle();
+        return;
+    }
+
+    window.location.href = '/contact-us.html';
+}, true);
 
 
 $(document).ready(function(){
@@ -62,4 +81,4 @@ $(document).ready(function(){
             return false;
    };
 
-  
+
