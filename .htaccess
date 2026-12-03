@@ -5,6 +5,14 @@ Options -MultiViews
 DirectoryIndex index.html
 RewriteEngine On
 
+# Security response headers (SEO/security audit, Dec 2026)
+# Keep HSTS limited to this host until every subdomain is verified for HTTPS.
+<IfModule mod_headers.c>
+    Header always set Strict-Transport-Security "max-age=31536000" "expr=%{HTTPS} == 'on'"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set Content-Security-Policy "frame-ancestors 'self'"
+</IfModule>
+
 # 1. Force HTTPS and the non-www host in a single 301 hop
 RewriteCond %{HTTPS} off [OR]
 RewriteCond %{HTTP_HOST} ^www\. [NC]
