@@ -1,0 +1,7 @@
+# robots.txt for https://designally.co.uk/
+# All pages, CSS, JS and images stay crawlable (Google needs them to render pages).
+
+User-agent: *
+Disallow: /pages.zip
+
+Sitemap: https://designally.co.uk/sitemap.xml
