@@ -1,0 +1,23 @@
+# Designally.co.uk - redirects & canonical URL rules (SEO audit, Dec 2026)
+# Preferred URL format: https://designally.co.uk/  and  https://designally.co.uk/page-name.html
+
+Options -MultiViews
+DirectoryIndex index.html
+RewriteEngine On
+
+# 1. Force HTTPS and the non-www host in a single 301 hop
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteRule ^(.*)$ https://designally.co.uk/$1 [R=301,L,NE]
+
+# 2. Old "#!" (hashbang / _escaped_fragment_) crawl variants -> clean URL
+RewriteCond %{QUERY_STRING} (^|&)_escaped_fragment_= [NC]
+RewriteRule ^(.*)$ https://designally.co.uk/$1? [R=301,L]
+
+# 3. Homepage duplicates (/index.html, /index, /default.php) -> /
+RewriteCond %{THE_REQUEST} \s/+(index(\.html?)?|default\.php)[\s?] [NC]
+RewriteRule ^ https://designally.co.uk/ [R=301,L]
+
+# 4. Duplicate trailing-slash versions of pages (/showcase.html/ -> /showcase.html)
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.+\.html)/+$ https://designally.co.uk/$1 [R=301,L]
