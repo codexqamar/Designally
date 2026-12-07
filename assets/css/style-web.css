@@ -238,7 +238,7 @@ header ul li.get-quote a {
 }
 
 .our-banner {
-    background: url("../images/our-banner.jpg") no-repeat;
+    background: url("../images/our-banner.webp") no-repeat;
     height: 100vh;
     width: 100%;
     background-size: cover;
@@ -338,7 +338,7 @@ header ul li.get-quote a {
 }
 
 footer {
-    background: url("../images/footer-bg.jpg") no-repeat;
+    background: url("../images/footer-bg.webp") no-repeat;
     background-size: cover;
     overflow: hidden;
 }
@@ -657,7 +657,7 @@ transition: .5s all;
 }
 
 .our-achivements .bg {
-    background: url("../images/achivement-bg.jpg") no-repeat;
+    background: url("../images/achivement-bg.webp") no-repeat;
     width: 100%;
     background-size: cover;
     padding: 30px 0;
@@ -1138,7 +1138,7 @@ button#showMore {
 
 .pack:after {
     content: '';
-    background: url("../images/pack-ftr-bg1.png") no-repeat;
+    background: url("../images/pack-ftr-bg1.webp") no-repeat;
     height: 83px;
     width: 100%;
     position: absolute;
@@ -1148,11 +1148,11 @@ button#showMore {
 }
 
 .our-pricing [class*='col-']:nth-child(2) .pack:after {
-    background: url("../images/pack-ftr-bg2.png");
+    background: url("../images/pack-ftr-bg2.webp");
 }
 
 .our-pricing [class*='col-']:nth-child(3) .pack:after {
-    background: url("../images/pack-ftr-bg3.png");
+    background: url("../images/pack-ftr-bg3.webp");
 }
 
 .our-pricing:after {
@@ -1344,7 +1344,7 @@ button#showMore {
 
 .testimonial {
     position: relative;
-    background: url("../images/testimonial-bg.png")no-repeat;
+    background: url("../images/testimonial-bg.webp")no-repeat;
     background-size: cover;
     width: 100%;
     overflow: hidden;
@@ -1554,7 +1554,7 @@ header ul li .submenu ul {
 }
 
 section.expert {
-    background: url("../images/achivement-bg.jpg") no-repeat;
+    background: url("../images/achivement-bg.webp") no-repeat;
     width: 100%;
     background-size: cover;
     padding: 10px 0;
@@ -2540,15 +2540,15 @@ header ul li .submenu:before {
 }
 
 .our-pricing [class*='col-']:nth-child(4) .pack:after {
-    background: url(../images/pack-ftr-bg4.png);
+    background: url(../images/pack-ftr-bg4.webp);
 }
 
 .our-pricing [class*='col-']:nth-child(4) .pack:after {
-    background: url(../images/pack-ftr-bg4.png);
+    background: url(../images/pack-ftr-bg4.webp);
 }
 
 .our-pricing [class*='col-']:nth-child(5) .pack:after {
-    background: url(../images/pack-ftr-bg5.png);
+    background: url(../images/pack-ftr-bg5.webp);
 }
 
 .get-consultancy:before {
@@ -3475,7 +3475,7 @@ img.loader {
     background-color: transparent;
 }
 .custom-modal .modal-body {
-    background-image: url(../images/popup-bg.jpg);
+    background-image: url(../images/popup-bg.webp);
     padding: 0;
     border-radius: 15px;
     border: 5px solid #e60404;
