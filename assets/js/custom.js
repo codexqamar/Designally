@@ -82,3 +82,22 @@ $(document).ready(function(){
    };
 
 
+
+// Accessibility (Dec 2026 audit): owl-carousel renders its pagination dots as empty
+// <button>s. Give each one an accessible name, and refresh it whenever owl rebuilds them.
+(function () {
+    function labelOwlDots() {
+        document.querySelectorAll('.owl-carousel').forEach(function (carousel) {
+            carousel.querySelectorAll('.owl-dot').forEach(function (dot, i) {
+                dot.setAttribute('aria-label', 'Go to slide ' + (i + 1));
+            });
+        });
+    }
+    if (window.jQuery) {
+        jQuery(document).on('initialized.owl.carousel refreshed.owl.carousel resized.owl.carousel', function () {
+            setTimeout(labelOwlDots, 0);
+        });
+    }
+    window.addEventListener('load', labelOwlDots);
+    document.addEventListener('DOMContentLoaded', labelOwlDots);
+})();
